@@ -1,0 +1,69 @@
+{
+  "includeCoAuthoredBy": false,
+  "permissions": {
+    "allowRead": true,
+    "allowWrite": true,
+    "allowExecute": true,
+    "allowWebFetch": true,
+    "approvalMode": "smart"
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "rtk hook claude"
+          }
+        ]
+      }
+    ]
+  },
+  "enabledPlugins": {
+    "rust-analyzer-lsp@claude-plugins-official": true,
+    "gopls-lsp@claude-plugins-official": true
+  },
+  "effortLevel": "medium",
+  "theme": "dark",
+  "editorMode": "vim",
+  "editor": {
+    "showDiffBeforeApply": true,
+    "contextLines": 5
+  },
+  "limits": {
+    "maxTokens": 4096,
+    "maxFilesRead": 10
+  },
+  "excludePatterns": [
+    "node_modules/**",
+    ".git/**",
+    "dist/**",
+    "build/**",
+    "*.log",
+    ".env*",
+    "*.lock",
+    "coverage/**"
+  ],
+  "customInstructions": "Be concise and direct. For low-effort tasks like grep, find, ls, cd, just show the relevant output without unnecessary explanation. For medium-effort tasks, provide brief context. For high-effort tasks, feel free to elaborate on reasoning and trade-offs.",
+  "aliases": {
+    "fast": "/effort low",
+    "normal": "/effort medium",
+    "deep": "/effort high"
+  },
+  "syntax": {
+    "defaultLanguage": "bash",
+    "autoFormat": true
+  },
+  "notifications": {
+    "onCompletion": true,
+    "onApprovalRequired": true
+  },
+  "logging": {
+    "level": "warn",
+    "saveToFile": false
+  },
+  "experimental": {
+    "extendedThinking": false
+  }
+}
