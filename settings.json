@@ -20,11 +20,17 @@
       }
     ]
   },
+  "statusLine": {
+    "type": "command",
+    "command": "/home/ernst/.claude/statusline.sh"
+  },
   "enabledPlugins": {
     "rust-analyzer-lsp@claude-plugins-official": true,
-    "gopls-lsp@claude-plugins-official": true
+    "gopls-lsp@claude-plugins-official": true,
+    "security-guidance@claude-plugins-official": true
   },
   "effortLevel": "medium",
+  "tui": "fullscreen",
   "theme": "dark",
   "editorMode": "vim",
   "editor": {

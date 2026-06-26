@@ -7,6 +7,8 @@
 
 !settings.json
 
+!statusline.sh
+
 skills
 !skills/commit-plan/SKILL.md
 !skills/bump-vulnerable-packages/SKILL.md
