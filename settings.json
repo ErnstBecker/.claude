@@ -5,7 +5,11 @@
     "allowWrite": true,
     "allowExecute": true,
     "allowWebFetch": true,
-    "approvalMode": "smart"
+    "approvalMode": "smart",
+    "deny": [
+      "Read(**/.env)",
+      "Bash(git push*)"
+    ]
   },
   "hooks": {
     "PreToolUse": [
@@ -29,7 +33,7 @@
     "gopls-lsp@claude-plugins-official": true,
     "security-guidance@claude-plugins-official": true
   },
-  "effortLevel": "medium",
+  "effortLevel": "low",
   "tui": "fullscreen",
   "theme": "dark",
   "editorMode": "vim",
